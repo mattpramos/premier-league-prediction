@@ -1,0 +1,231 @@
+season,gameweek,kickoff_time,home_team,away_team,p_away_win,p_draw,p_home_win,prediction,model
+2026-2027,16,2026-12-19 12:30:00+00:00,Brentford,Newcastle,0.319,0.243,0.439,H,Random forest
+2026-2027,16,2026-12-19 15:00:00+00:00,Bournemouth,Coventry City,0.155,0.172,0.674,H,Random forest
+2026-2027,16,2026-12-19 15:00:00+00:00,Leeds,Fulham,0.169,0.292,0.539,H,Random forest
+2026-2027,16,2026-12-19 15:00:00+00:00,Man City,Hull City,0.203,0.227,0.57,H,Random forest
+2026-2027,16,2026-12-19 17:30:00+00:00,Liverpool,Spurs,0.227,0.264,0.509,H,Random forest
+2026-2027,16,2026-12-20 14:00:00+00:00,Brighton,Ipswich Town,0.058,0.141,0.801,H,Random forest
+2026-2027,16,2026-12-20 14:00:00+00:00,Nott'm Forest,Everton,0.294,0.253,0.454,H,Random forest
+2026-2027,16,2026-12-20 14:00:00+00:00,Sunderland,Crystal Palace,0.219,0.227,0.554,H,Random forest
+2026-2027,16,2026-12-20 16:30:00+00:00,Arsenal,Man Utd,0.075,0.184,0.741,H,Random forest
+2026-2027,16,2026-12-21 20:00:00+00:00,Chelsea,Aston Villa,0.251,0.228,0.522,H,Random forest
+2026-2027,17,2026-12-26 12:30:00+00:00,Aston Villa,Leeds,0.321,0.281,0.399,H,Random forest
+2026-2027,17,2026-12-26 15:00:00+00:00,Ipswich Town,Brentford,0.453,0.37,0.177,A,Random forest
+2026-2027,17,2026-12-26 15:00:00+00:00,Spurs,Bournemouth,0.33,0.275,0.395,H,Random forest
+2026-2027,17,2026-12-26 15:00:00+00:00,Everton,Sunderland,0.288,0.217,0.494,H,Random forest
+2026-2027,17,2026-12-26 15:00:00+00:00,Fulham,Brighton,0.473,0.322,0.205,A,Random forest
+2026-2027,17,2026-12-26 17:30:00+00:00,Hull City,Liverpool,0.309,0.342,0.35,H,Random forest
+2026-2027,17,2026-12-26 20:00:00+00:00,Newcastle,Man City,0.436,0.369,0.195,A,Random forest
+2026-2027,17,2026-12-27 14:00:00+00:00,Coventry City,Chelsea,0.424,0.363,0.213,A,Random forest
+2026-2027,17,2026-12-27 16:30:00+00:00,Man Utd,Nott'm Forest,0.407,0.221,0.372,A,Random forest
+2026-2027,17,2026-12-27 19:00:00+00:00,Crystal Palace,Arsenal,0.648,0.27,0.082,A,Random forest
+2026-2027,18,2026-12-29 19:30:00+00:00,Hull City,Leeds,0.323,0.325,0.352,H,Random forest
+2026-2027,18,2026-12-29 19:30:00+00:00,Spurs,Brighton,0.392,0.292,0.315,A,Random forest
+2026-2027,18,2026-12-29 20:15:00+00:00,Everton,Man City,0.534,0.304,0.162,A,Random forest
+2026-2027,18,2026-12-30 19:30:00+00:00,Newcastle,Nott'm Forest,0.235,0.287,0.478,H,Random forest
+2026-2027,18,2026-12-30 19:30:00+00:00,Coventry City,Brentford,0.438,0.289,0.273,A,Random forest
+2026-2027,18,2026-12-30 19:30:00+00:00,Crystal Palace,Bournemouth,0.609,0.293,0.098,A,Random forest
+2026-2027,18,2026-12-30 19:30:00+00:00,Fulham,Arsenal,0.55,0.272,0.178,A,Random forest
+2026-2027,18,2026-12-30 19:30:00+00:00,Man Utd,Sunderland,0.263,0.257,0.479,H,Random forest
+2026-2027,18,2026-12-30 20:15:00+00:00,Ipswich Town,Chelsea,0.57,0.283,0.147,A,Random forest
+2026-2027,18,2026-12-30 20:15:00+00:00,Aston Villa,Liverpool,0.377,0.235,0.388,H,Random forest
+2026-2027,19,2027-01-01 20:00:00+00:00,Leeds,Everton,0.138,0.273,0.59,H,Random forest
+2026-2027,19,2027-01-02 12:30:00+00:00,Brighton,Man Utd,0.132,0.272,0.596,H,Random forest
+2026-2027,19,2027-01-02 15:00:00+00:00,Arsenal,Ipswich Town,0.04,0.115,0.845,H,Random forest
+2026-2027,19,2027-01-02 15:00:00+00:00,Brentford,Crystal Palace,0.154,0.344,0.502,H,Random forest
+2026-2027,19,2027-01-02 15:00:00+00:00,Liverpool,Coventry City,0.08,0.211,0.709,H,Random forest
+2026-2027,19,2027-01-02 15:00:00+00:00,Nott'm Forest,Fulham,0.262,0.3,0.438,H,Random forest
+2026-2027,19,2027-01-02 15:00:00+00:00,Sunderland,Hull City,0.345,0.279,0.376,H,Random forest
+2026-2027,19,2027-01-02 17:30:00+00:00,Bournemouth,Aston Villa,0.343,0.236,0.421,H,Random forest
+2026-2027,19,2027-01-03 14:00:00+00:00,Chelsea,Newcastle,0.304,0.244,0.452,H,Random forest
+2026-2027,19,2027-01-03 16:30:00+00:00,Man City,Spurs,0.276,0.293,0.431,H,Random forest
+2026-2027,20,2027-01-05 19:30:00+00:00,Everton,Aston Villa,0.382,0.276,0.342,A,Random forest
+2026-2027,20,2027-01-05 19:30:00+00:00,Nott'm Forest,Hull City,0.317,0.233,0.45,H,Random forest
+2026-2027,20,2027-01-05 19:30:00+00:00,Arsenal,Brentford,0.093,0.156,0.751,H,Random forest
+2026-2027,20,2027-01-05 19:30:00+00:00,Brighton,Bournemouth,0.237,0.249,0.515,H,Random forest
+2026-2027,20,2027-01-05 20:15:00+00:00,Sunderland,Liverpool,0.548,0.299,0.153,A,Random forest
+2026-2027,20,2027-01-06 19:30:00+00:00,Crystal Palace,Chelsea,0.608,0.25,0.141,A,Random forest
+2026-2027,20,2027-01-06 19:30:00+00:00,Fulham,Spurs,0.428,0.278,0.294,A,Random forest
+2026-2027,20,2027-01-06 19:30:00+00:00,Ipswich Town,Coventry City,0.409,0.293,0.298,A,Random forest
+2026-2027,20,2027-01-06 20:15:00+00:00,Leeds,Man City,0.326,0.312,0.362,H,Random forest
+2026-2027,20,2027-01-07 20:00:00+00:00,Man Utd,Newcastle,0.388,0.225,0.386,A,Random forest
+2026-2027,21,2027-01-16 12:30:00+00:00,Coventry City,Everton,0.395,0.272,0.333,A,Random forest
+2026-2027,21,2027-01-16 15:00:00+00:00,Newcastle,Fulham,0.236,0.267,0.496,H,Random forest
+2026-2027,21,2027-01-16 15:00:00+00:00,Chelsea,Sunderland,0.266,0.309,0.426,H,Random forest
+2026-2027,21,2027-01-16 15:00:00+00:00,Hull City,Arsenal,0.43,0.392,0.179,A,Random forest
+2026-2027,21,2027-01-16 15:00:00+00:00,Liverpool,Crystal Palace,0.094,0.205,0.701,H,Random forest
+2026-2027,21,2027-01-16 15:00:00+00:00,Man City,Nott'm Forest,0.162,0.278,0.56,H,Random forest
+2026-2027,21,2027-01-16 17:30:00+00:00,Aston Villa,Man Utd,0.168,0.345,0.487,H,Random forest
+2026-2027,21,2027-01-17 14:00:00+00:00,Bournemouth,Ipswich Town,0.057,0.16,0.783,H,Random forest
+2026-2027,21,2027-01-17 16:30:00+00:00,Spurs,Leeds,0.345,0.22,0.436,H,Random forest
+2026-2027,21,2027-01-18 20:00:00+00:00,Brentford,Brighton,0.346,0.259,0.395,H,Random forest
+2026-2027,22,2027-01-23 15:00:00+00:00,Fulham,Aston Villa,0.514,0.242,0.244,A,Random forest
+2026-2027,22,2027-01-23 15:00:00+00:00,Ipswich Town,Hull City,0.535,0.288,0.176,A,Random forest
+2026-2027,22,2027-01-23 17:30:00+00:00,Arsenal,Newcastle,0.11,0.244,0.646,H,Random forest
+2026-2027,22,2027-01-23 20:00:00+00:00,Brighton,Man City,0.332,0.227,0.441,H,Random forest
+2026-2027,22,2027-01-24 14:00:00+00:00,Crystal Palace,Spurs,0.501,0.356,0.143,A,Random forest
+2026-2027,22,2027-01-24 14:00:00+00:00,Everton,Brentford,0.361,0.327,0.312,A,Random forest
+2026-2027,22,2027-01-24 14:00:00+00:00,Nott'm Forest,Bournemouth,0.503,0.324,0.173,A,Random forest
+2026-2027,22,2027-01-24 14:00:00+00:00,Sunderland,Coventry City,0.305,0.287,0.409,H,Random forest
+2026-2027,22,2027-01-24 16:30:00+00:00,Man Utd,Liverpool,0.545,0.261,0.194,A,Random forest
+2026-2027,22,2027-01-25 20:00:00+00:00,Leeds,Chelsea,0.182,0.199,0.619,H,Random forest
+2026-2027,23,2027-01-30 12:30:00+00:00,Liverpool,Everton,0.171,0.244,0.586,H,Random forest
+2026-2027,23,2027-01-30 15:00:00+00:00,Aston Villa,Ipswich Town,0.102,0.209,0.688,H,Random forest
+2026-2027,23,2027-01-30 15:00:00+00:00,Newcastle,Brighton,0.349,0.426,0.225,D,Random forest
+2026-2027,23,2027-01-30 17:30:00+00:00,Chelsea,Nott'm Forest,0.244,0.293,0.463,H,Random forest
+2026-2027,23,2027-01-31 14:00:00+00:00,Bournemouth,Fulham,0.242,0.203,0.555,H,Random forest
+2026-2027,23,2027-01-31 14:00:00+00:00,Coventry City,Leeds,0.562,0.28,0.158,A,Random forest
+2026-2027,23,2027-01-31 14:00:00+00:00,Hull City,Crystal Palace,0.146,0.281,0.573,H,Random forest
+2026-2027,23,2027-01-31 14:00:00+00:00,Spurs,Sunderland,0.148,0.207,0.645,H,Random forest
+2026-2027,23,2027-01-31 16:30:00+00:00,Man City,Arsenal,0.295,0.359,0.346,D,Random forest
+2026-2027,23,2027-02-01 20:00:00+00:00,Brentford,Man Utd,0.133,0.392,0.475,H,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Sunderland,Aston Villa,0.534,0.285,0.181,A,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Nott'm Forest,Brentford,0.356,0.26,0.384,H,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Man Utd,Chelsea,0.406,0.204,0.389,A,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Ipswich Town,Spurs,0.553,0.346,0.101,A,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Leeds,Bournemouth,0.21,0.269,0.521,H,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Everton,Newcastle,0.298,0.265,0.437,H,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Fulham,Man City,0.586,0.26,0.154,A,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Crystal Palace,Coventry City,0.392,0.227,0.381,A,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Brighton,Hull City,0.197,0.23,0.572,H,Random forest
+2026-2027,24,2027-02-06 15:00:00+00:00,Arsenal,Liverpool,0.193,0.271,0.536,H,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Newcastle,Chelsea,0.324,0.234,0.442,H,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Man Utd,Brighton,0.463,0.251,0.286,A,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Ipswich Town,Arsenal,0.623,0.294,0.082,A,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Hull City,Sunderland,0.185,0.397,0.418,H,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Spurs,Man City,0.384,0.307,0.309,A,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Everton,Leeds,0.39,0.342,0.268,A,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Crystal Palace,Brentford,0.417,0.357,0.227,A,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Coventry City,Liverpool,0.464,0.346,0.19,A,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Aston Villa,Bournemouth,0.361,0.257,0.381,H,Random forest
+2026-2027,25,2027-02-10 20:00:00+00:00,Fulham,Nott'm Forest,0.28,0.276,0.444,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Sunderland,Everton,0.326,0.373,0.301,D,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Nott'm Forest,Man Utd,0.219,0.198,0.583,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Man City,Newcastle,0.155,0.24,0.605,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Liverpool,Hull City,0.195,0.232,0.573,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Leeds,Aston Villa,0.248,0.238,0.514,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Chelsea,Ipswich Town,0.159,0.32,0.521,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Brentford,Coventry City,0.274,0.257,0.469,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Arsenal,Fulham,0.091,0.217,0.692,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Bournemouth,Crystal Palace,0.107,0.185,0.708,H,Random forest
+2026-2027,26,2027-02-20 15:00:00+00:00,Brighton,Spurs,0.263,0.281,0.457,H,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Ipswich Town,Brighton,0.574,0.35,0.076,A,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Spurs,Liverpool,0.391,0.294,0.316,A,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Newcastle,Brentford,0.308,0.285,0.407,H,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Man Utd,Arsenal,0.623,0.199,0.178,A,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Hull City,Man City,0.375,0.363,0.261,A,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Fulham,Leeds,0.42,0.267,0.313,A,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Everton,Nott'm Forest,0.311,0.251,0.437,H,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Crystal Palace,Sunderland,0.417,0.247,0.336,A,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Coventry City,Bournemouth,0.452,0.367,0.181,A,Random forest
+2026-2027,27,2027-02-27 15:00:00+00:00,Aston Villa,Chelsea,0.294,0.284,0.422,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Nott'm Forest,Newcastle,0.326,0.296,0.378,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Man City,Everton,0.117,0.249,0.635,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Liverpool,Aston Villa,0.231,0.237,0.532,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Leeds,Hull City,0.179,0.214,0.607,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Sunderland,Man Utd,0.23,0.281,0.489,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Brighton,Fulham,0.186,0.318,0.496,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Brentford,Ipswich Town,0.13,0.248,0.622,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Arsenal,Crystal Palace,0.046,0.12,0.834,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Bournemouth,Spurs,0.325,0.288,0.387,H,Random forest
+2026-2027,28,2027-03-03 20:00:00+00:00,Chelsea,Coventry City,0.27,0.298,0.432,H,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Spurs,Nott'm Forest,0.202,0.241,0.557,H,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Sunderland,Brentford,0.46,0.316,0.224,A,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Man Utd,Everton,0.361,0.263,0.375,H,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Liverpool,Ipswich Town,0.056,0.171,0.773,H,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Leeds,Brighton,0.268,0.275,0.457,H,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Crystal Palace,Fulham,0.429,0.277,0.294,A,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Chelsea,Arsenal,0.46,0.361,0.179,A,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Aston Villa,Hull City,0.322,0.264,0.414,H,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Bournemouth,Newcastle,0.179,0.246,0.575,H,Random forest
+2026-2027,29,2027-03-13 15:00:00+00:00,Coventry City,Man City,0.588,0.278,0.134,A,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Man City,Man Utd,0.12,0.207,0.673,H,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Nott'm Forest,Aston Villa,0.485,0.275,0.239,A,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Newcastle,Leeds,0.377,0.29,0.333,A,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Ipswich Town,Crystal Palace,0.342,0.276,0.382,H,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Hull City,Chelsea,0.272,0.292,0.436,H,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Everton,Spurs,0.339,0.228,0.433,H,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Brighton,Coventry City,0.095,0.199,0.706,H,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Brentford,Bournemouth,0.295,0.267,0.438,H,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Arsenal,Sunderland,0.075,0.167,0.757,H,Random forest
+2026-2027,30,2027-03-20 15:00:00+00:00,Fulham,Liverpool,0.396,0.351,0.253,A,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Spurs,Brentford,0.332,0.225,0.442,H,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Sunderland,Ipswich Town,0.267,0.241,0.491,H,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Liverpool,Newcastle,0.19,0.258,0.553,H,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Leeds,Nott'm Forest,0.173,0.302,0.525,H,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Man Utd,Hull City,0.366,0.216,0.418,H,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Coventry City,Arsenal,0.616,0.259,0.125,A,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Chelsea,Fulham,0.356,0.313,0.331,A,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Aston Villa,Brighton,0.358,0.294,0.348,A,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Bournemouth,Man City,0.332,0.305,0.363,H,Random forest
+2026-2027,31,2027-04-10 14:00:00+00:00,Crystal Palace,Everton,0.494,0.255,0.251,A,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Nott'm Forest,Liverpool,0.373,0.405,0.222,D,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Arsenal,Aston Villa,0.138,0.292,0.57,H,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Brentford,Leeds,0.335,0.221,0.443,H,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Brighton,Chelsea,0.137,0.189,0.674,H,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Everton,Bournemouth,0.426,0.282,0.292,A,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Fulham,Sunderland,0.207,0.239,0.554,H,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Hull City,Coventry City,0.221,0.28,0.499,H,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Ipswich Town,Man Utd,0.339,0.365,0.296,D,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Man City,Crystal Palace,0.062,0.17,0.768,H,Random forest
+2026-2027,32,2027-04-17 14:00:00+00:00,Newcastle,Spurs,0.415,0.282,0.303,A,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Newcastle,Ipswich Town,0.086,0.172,0.742,H,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Man Utd,Crystal Palace,0.226,0.211,0.564,H,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Spurs,Hull City,0.225,0.176,0.598,H,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Nott'm Forest,Sunderland,0.267,0.231,0.502,H,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Leeds,Liverpool,0.233,0.295,0.471,H,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Brentford,Fulham,0.317,0.284,0.399,H,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Chelsea,Man City,0.443,0.324,0.232,A,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Everton,Brighton,0.41,0.408,0.182,A,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Aston Villa,Coventry City,0.225,0.243,0.532,H,Random forest
+2026-2027,33,2027-04-24 14:00:00+00:00,Bournemouth,Arsenal,0.29,0.363,0.347,D,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Sunderland,Newcastle,0.482,0.319,0.199,A,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Man City,Brentford,0.108,0.161,0.731,H,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Liverpool,Chelsea,0.192,0.24,0.568,H,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Ipswich Town,Leeds,0.558,0.362,0.08,A,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Hull City,Bournemouth,0.313,0.312,0.375,H,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Crystal Palace,Aston Villa,0.607,0.292,0.101,A,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Coventry City,Man Utd,0.297,0.34,0.364,H,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Brighton,Nott'm Forest,0.156,0.302,0.542,H,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Arsenal,Spurs,0.212,0.284,0.504,H,Random forest
+2026-2027,34,2027-05-01 14:00:00+00:00,Fulham,Everton,0.281,0.302,0.417,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Man City,Liverpool,0.207,0.268,0.526,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Spurs,Chelsea,0.248,0.179,0.574,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Nott'm Forest,Crystal Palace,0.123,0.154,0.723,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Newcastle,Coventry City,0.216,0.188,0.595,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Leeds,Arsenal,0.359,0.361,0.28,D,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Bournemouth,Man Utd,0.123,0.188,0.689,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Everton,Hull City,0.357,0.243,0.399,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Brighton,Sunderland,0.167,0.298,0.535,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Brentford,Aston Villa,0.311,0.252,0.437,H,Random forest
+2026-2027,35,2027-05-08 14:00:00+00:00,Fulham,Ipswich Town,0.132,0.144,0.724,H,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Ipswich Town,Man City,0.669,0.245,0.086,A,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Man Utd,Leeds,0.409,0.214,0.377,A,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Liverpool,Brentford,0.163,0.182,0.655,H,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Sunderland,Bournemouth,0.539,0.319,0.141,A,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Hull City,Fulham,0.263,0.391,0.346,D,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Chelsea,Everton,0.256,0.313,0.432,H,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Coventry City,Spurs,0.488,0.308,0.204,A,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Aston Villa,Newcastle,0.279,0.282,0.438,H,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Arsenal,Nott'm Forest,0.085,0.222,0.692,H,Random forest
+2026-2027,36,2027-05-15 14:00:00+00:00,Crystal Palace,Brighton,0.541,0.361,0.098,A,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Spurs,Man Utd,0.176,0.243,0.581,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Nott'm Forest,Ipswich Town,0.153,0.204,0.643,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Man City,Aston Villa,0.214,0.248,0.538,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Leeds,Sunderland,0.177,0.279,0.545,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Newcastle,Crystal Palace,0.125,0.179,0.696,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Everton,Arsenal,0.589,0.27,0.141,A,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Brighton,Liverpool,0.263,0.228,0.509,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Brentford,Hull City,0.332,0.248,0.42,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Bournemouth,Chelsea,0.221,0.244,0.535,H,Random forest
+2026-2027,37,2027-05-23 14:00:00+00:00,Fulham,Coventry City,0.152,0.199,0.649,H,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Man Utd,Fulham,0.279,0.253,0.468,H,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Arsenal,Brighton,0.21,0.273,0.517,H,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Aston Villa,Spurs,0.377,0.289,0.335,A,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Chelsea,Brentford,0.276,0.241,0.484,H,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Coventry City,Nott'm Forest,0.445,0.271,0.284,A,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Crystal Palace,Leeds,0.499,0.307,0.194,A,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Hull City,Newcastle,0.283,0.307,0.41,H,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Ipswich Town,Everton,0.515,0.333,0.152,A,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Liverpool,Bournemouth,0.268,0.277,0.455,H,Random forest
+2026-2027,38,2027-05-30 15:00:00+00:00,Sunderland,Man City,0.622,0.271,0.108,A,Random forest

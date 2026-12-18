@@ -1,0 +1,9 @@
+model,cv_log_loss,accuracy,log_loss,draws_predicted,best_params
+Always home win,,0.42,1.0881257395694608,0,
+Class frequencies,,0.42,1.0881257395694608,0,
+Elo-only logistic regression,,0.4666666666666667,1.0421252969801313,0,
+Logistic regression,1.0309676869156892,0.47333333333333333,1.1241394009317558,4,{'logisticregression__C': 0.01}
+Random forest,1.0245485498918043,0.5,1.0240664460640474,1,"{'randomforestclassifier__max_features': 'sqrt', 'randomforestclassifier__min_samples_leaf': 10}"
+Gradient boosting,1.0450175015108327,0.4866666666666667,1.0142249416923501,4,"{'histgradientboostingclassifier__learning_rate': 0.02, 'histgradientboostingclassifier__max_depth': 2, 'histgradientboostingclassifier__max_iter': 100, 'histgradientboostingclassifier__min_samples_leaf': 30}"
+Neural net (MLP),1.0940676013218726,0.44666666666666666,1.1610175159016387,3,"{'mlpclassifier__alpha': 1.0, 'mlpclassifier__hidden_layer_sizes': (32, 16)}"
+Bookmaker odds (benchmark),,0.4666666666666667,1.0424690026975427,0,
